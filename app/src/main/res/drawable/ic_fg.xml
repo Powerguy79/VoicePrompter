@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 대본 줄 + 읽기 기준선 화살표 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#5D6473" android:pathData="M40,36h30v5h-30z" />
+    <path android:fillColor="#FFD45C" android:pathData="M40,48h30v6h-30z" />
+    <path android:fillColor="#F4F1EA" android:pathData="M40,61h26v5h-26z" />
+    <path android:fillColor="#F4F1EA" android:pathData="M40,72h22v5h-22z" />
+    <path android:fillColor="#FFD45C" android:pathData="M30,45l8,6l-8,6z" />
+</vector>
